@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,25 +8,30 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <div class="wrapper">
     <form action="#">
       <h2>Login</h2>
-        <div class="input-field">
-          <select id="login" required>
-            <option value="" disabled selected></option>
-            <option value="1">Shift 1</option>
-            <option value="2">Shift 2</option>
-            <option value="3">Master</option>
-            <option value="4">Admin</option>
-          </select>
-          <label>Username</label>
-        </div>
+
+      <div class="input-field">
+        <select id="login" required>
+          <option value="" disabled selected></option>
+          <option value="1">Shift 1</option>
+          <option value="2">Shift 2</option>
+          <option value="3">Master</option>
+          <option value="4">Admin</option>
+        </select>
+        <label for="login">Username</label>
+      </div>
+
       <div class="input-field">
         <input type="password" required>
         <label>Enter your password</label>
       </div>
+
       <button type="submit">Login</button>
     </form>
   </div>
+
 </body>
 </html>
