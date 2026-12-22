@@ -1,13 +1,13 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@200;300;400;500;600;700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Open Sans", sans-serif;
 }
-.hero {
-  background-image: url("../john-towner-3Kv48NS4WUU-unsplash.jpg");
-}
+
 body {
   display: flex;
   align-items: center;
@@ -15,18 +15,24 @@ body {
   min-height: 100vh;
   width: 100%;
   padding: 0 10px;
-  background-size: cover;
-  background-position: center;
+  position: relative;
 }
+
+/* Background */
 body::before {
   content: "";
-  position: absolute;
-  width: 100%;
-  height: 100%;
+  position: fixed;
+  inset: 0;
+  background-image: url("../john-towner-3Kv48NS4WUU-unsplash.jpg");
   background-position: center;
   background-size: cover;
+  background-repeat: no-repeat;
+  z-index: -1;
 }
+
+/* Wrapper */
 .wrapper {
+  position: relative;
   width: 400px;
   border-radius: 8px;
   padding: 30px;
@@ -35,15 +41,20 @@ body::before {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
+
+/* Form */
 form {
   display: flex;
   flex-direction: column;
 }
+
 h2 {
   font-size: 2rem;
   margin-bottom: 20px;
   color: #fff;
 }
+
+/* Input Field */
 .input-field {
   position: relative;
   border-bottom: 2px solid #ccc;
@@ -61,7 +72,7 @@ h2 {
   color: #fff;
 }
 
-/* Styling select */
+/* Select */
 .input-field select {
   appearance: none;
   -webkit-appearance: none;
@@ -69,13 +80,12 @@ h2 {
   padding-top: 10px;
 }
 
-/* Warna pilihan dropdown */
 .input-field select option {
   background: #333;
   color: #fff;
 }
 
-/* Styling label */
+/* Label */
 .input-field label {
   position: absolute;
   top: 50%;
@@ -87,62 +97,68 @@ h2 {
   transition: 0.15s ease;
 }
 
-/* Animasi label untuk input */
+/* Floating Label */
 .input-field input:focus ~ label,
-.input-field input:valid ~ label {
-  font-size: 0.8rem;
-  top: 10px;
-  transform: translateY(-120%);
-}
-
-/* Animasi label untuk select */
+.input-field input:valid ~ label,
 .input-field select:focus ~ label,
 .input-field select:valid ~ label {
   font-size: 0.8rem;
   top: 10px;
   transform: translateY(-120%);
 }
+
+/* Forget Password */
 .forget {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin: 25px 0 35px 0;
+  margin: 25px 0 35px;
   color: #fff;
 }
+
 #remember {
   accent-color: #fff;
 }
+
 .forget label {
   display: flex;
   align-items: center;
 }
+
 .forget label p {
   margin-left: 8px;
 }
+
+/* Link */
 .wrapper a {
   color: #efefef;
   text-decoration: none;
 }
+
 .wrapper a:hover {
   text-decoration: underline;
 }
+
+/* Button */
 button {
   background: #fff;
   color: #000;
   font-weight: 600;
-  border: none;
+  border: 2px solid transparent;
   padding: 12px 20px;
   cursor: pointer;
   border-radius: 3px;
   font-size: 16px;
-  border: 2px solid transparent;
   transition: 0.3s ease;
 }
+
 button:hover {
   color: #fff;
   border-color: #fff;
   background: rgba(255, 255, 255, 0.15);
 }
+
+/* Register */
 .register {
   text-align: center;
   margin-top: 30px;
