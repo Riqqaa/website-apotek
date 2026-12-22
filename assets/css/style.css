@@ -23,7 +23,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background-image: url("john-towner-3Kv48NS4WUU-unsplash.jpg");
+  background-image: url("../images/background.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
