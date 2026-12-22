@@ -7,8 +7,6 @@
 }
 .hero {
   background-image: url("../john-towner-3Kv48NS4WUU-unsplash.jpg");
-  background-size: cover;
-  background-position: center;
 }
 body {
   display: flex;
@@ -17,6 +15,8 @@ body {
   min-height: 100vh;
   width: 100%;
   padding: 0 10px;
+  background-size: cover;
+  background-position: center;
 }
 body::before {
   content: "";
