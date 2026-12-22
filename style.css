@@ -5,7 +5,11 @@
   box-sizing: border-box;
   font-family: "Open Sans", sans-serif;
 }
-
+.hero {
+  background-image: url("../john-towner-3Kv48NS4WUU-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+}
 body {
   display: flex;
   align-items: center;
@@ -19,7 +23,6 @@ body::before {
   position: absolute;
   width: 100%;
   height: 100%;
-  background-image: url("../john-towner-3Kv48NS4WUU-unsplash.jpg");
   background-position: center;
   background-size: cover;
 }
@@ -46,6 +49,33 @@ h2 {
   border-bottom: 2px solid #ccc;
   margin: 15px 0;
 }
+
+.input-field input,
+.input-field select {
+  width: 100%;
+  height: 40px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Styling select */
+.input-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-top: 10px;
+}
+
+/* Warna pilihan dropdown */
+.input-field select option {
+  background: #333;
+  color: #fff;
+}
+
+/* Styling label */
 .input-field label {
   position: absolute;
   top: 50%;
@@ -56,17 +86,18 @@ h2 {
   pointer-events: none;
   transition: 0.15s ease;
 }
-.input-field input {
-  width: 100%;
-  height: 40px;
-  background: transparent;
-  border: none;
-  outline: none;
-  font-size: 16px;
-  color: #fff;
+
+/* Animasi label untuk input */
+.input-field input:focus ~ label,
+.input-field input:valid ~ label {
+  font-size: 0.8rem;
+  top: 10px;
+  transform: translateY(-120%);
 }
-.input-field input:focus~label,
-.input-field input:valid~label {
+
+/* Animasi label untuk select */
+.input-field select:focus ~ label,
+.input-field select:valid ~ label {
   font-size: 0.8rem;
   top: 10px;
   transform: translateY(-120%);
